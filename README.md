@@ -1,12 +1,5 @@
-# platsprites (web)
+# platsprites-web
 
-Versión web de platsprites, publicada en GitHub Pages: https://cacosted.github.io/platsprites-web/
+platsprites ahora se llama **romcontrol** y su versión web está en https://cacosted.github.io/romcontrol/ (se publica desde el repo `cacosted/cacosted.github.io`, carpeta `romcontrol/`).
 
-Cambia los sprites del protagonista y de los rivales en ROMs de Pokémon Platino, HeartGold, SoulSilver, Negro, Blanco y Esmeralda. Todo corre en tu navegador con Pyodide: la ROM y los PNG nunca salen de la pestaña.
-
-`index.html` se genera desde el repo privado `platinum-sprites`. Para actualizarlo:
-
-```bash
-cd ../platinum-sprites && uv run platsprites web ../platsprites-web/index.html
-cd ../platsprites-web && git commit -am "Actualizar la página" && git push
-```
+Este repo solo deja una página que redirige ahí, para que no se rompan los enlaces viejos a https://cacosted.github.io/platsprites-web/.
